@@ -1,0 +1,10 @@
+gemini.key
+admin.hash
+data/tickets.db
+hasil_training.zip
+models/hasil/
+__pycache__/
+.pytest_cache/
+*.csv
+!data/faq_kkn.csv
+!data/model_comparison.csv
