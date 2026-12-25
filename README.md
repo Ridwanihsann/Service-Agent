@@ -20,12 +20,6 @@ jawab FAQ, minta klarifikasi, tawarkan tiket, atau tolak.
 | SVM | 0,854 | 0,503 |
 | BiLSTM | 0,843 | 0,497 |
 
-## Keterbatasan
-- Kelas info_kelompok_lokasi: F1 0 pada data uji (hanya 3 contoh).
-- Label dibuat dengan bantuan AI.
-- Ambang FAQ (0,45) ditetapkan manual, belum divalidasi pada data terpisah.
-- Tiket hanya tersimpan lokal, tidak terkirim ke LP2M.
-
 ## Versi 2: Gemini + pencarian juknis
 Buat API key di https://aistudio.google.com/apikey, lalu simpan di file `gemini.key` (satu baris) pada folder ini.
 Jangan bagikan atau unggah file tersebut. Pertanyaan dikirim ke Google (tier gratis dapat memakainya untuk pengembangan produk).
